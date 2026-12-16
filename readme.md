@@ -11,6 +11,8 @@ Databases: `docker compose up -d` (MongoDB 27017, PostgreSQL 5432).
 
 ## Windows
 
+Easiest: paste [SOP-AI.md](SOP-AI.md) into your AI and it sets everything up.
+
 Needs Python 3.12, Docker Desktop and Git. In PowerShell, from this folder:
 
     git clone https://github.com/D-SOPHORN/na_system_a_fastapi.git
