@@ -1,0 +1,2 @@
+# Keep LF on Windows too: CRLF in Dockerfiles / .env breaks the containers
+* text=auto eol=lf
