@@ -7,7 +7,7 @@ from pymongo import MongoClient
 USERNAME = os.getenv("MONGO_INITDB_ROOT_USERNAME", "admin")
 PASSWORD = os.getenv("MONGO_INITDB_ROOT_PASSWORD", "adminadmin")
 HOST = os.getenv("MONGO_HOST", "localhost")
-PORT = 27017
+PORT = int(os.getenv("MONGO_PORT", "27017"))
 
 client = MongoClient(f"mongodb://{USERNAME}:{PASSWORD}@{HOST}:{PORT}")
 db = client["database"]
